@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Eduardo Levi</title>
+  <meta name="description" content="Portfólio de Eduardo Levi, estudante de Odontologia na Universidade Feevale. Conheça minha formação complementar, projetos acadêmicos e disponibilidade para estágio.">
+  <meta name="theme-color" content="#1f242d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f242d'/%3E%3Ctext x='50' y='67' font-family='Arial, sans-serif' font-size='46' font-weight='700' fill='%230ef' text-anchor='middle'%3EEL%3C/text%3E%3C/svg%3E">
+
+  <!-- fontes: preconnect evita o bloqueio de renderização do @import -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ícones: SVGs embutidos abaixo (sem depender de CDN externo) -->
+
+  <!-- css próprio -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- =========================================================
+       ÍCONES (SVG embutido)
+       Todos os ícones do site ficam definidos aqui uma única vez
+       e são reutilizados via <use href="#icon-nome">. Assim o
+       site não depende de nenhum CDN externo para exibi-los.
+  ========================================================= -->
+  <svg style="position:absolute; width:0; height:0; overflow:hidden" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24">
+        <path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-chevron-left" viewBox="0 0 24 24">
+        <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+        <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-chevron-up" viewBox="0 0 24 24">
+        <path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-envelope" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M3.5 6.5L12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-map" viewBox="0 0 24 24">
+        <path d="M12 21s7-6.5 7-11.5A7 7 0 105 9.5C5 14.5 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="12" cy="9.5" r="2.3" fill="none" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="icon-clipboard" viewBox="0 0 24 24">
+        <rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="8.5" y="2.5" width="7" height="3" rx="1" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M8 11h8M8 15h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-medbadge" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-tooth" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2C7.5 2 4 4.8 4 9.2c0 2.8.8 5.4 1.6 7.9.5 1.6.9 3.2 1.7 4.2.4.5 1 .7 1.5.4.5-.3.7-1 .8-1.6.2-1.2.3-2.5.5-3.7.2-1.1.7-1.9 1.9-1.9s1.7.8 1.9 1.9c.2 1.2.3 2.5.5 3.7.1.6.3 1.3.8 1.6.5.3 1.1.1 1.5-.4.8-1 1.2-2.6 1.7-4.2.8-2.5 1.6-5.1 1.6-7.9C20 4.8 16.5 2 12 2z"/>
+        <ellipse cx="9" cy="7.2" rx="2.1" ry="3" fill="#fff" opacity=".25" transform="rotate(-18 9 7.2)"/>
+      </symbol>
+      <symbol id="icon-clinic" viewBox="0 0 24 24">
+        <rect x="3" y="8" width="18" height="13" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M12 11.5v4M10 13.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M8 21v-4h8v4" fill="none" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="icon-list-check" viewBox="0 0 24 24">
+        <path d="M9 6h11M9 12h11M9 18h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-cap" viewBox="0 0 24 24">
+        <path d="M12 3L2 8l10 5 10-5-10-5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M22 8v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-html5" viewBox="0 0 24 24">
+        <path d="M4 3l1.6 18L12 22l6.4-1L20 3H4z" fill="currentColor" opacity=".12"/>
+        <path d="M4 3l1.6 18L12 22l6.4-1L20 3H4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M7 7h10l-.4 4.3H9.8l.2 2.3h6.4l-.5 5-3.9 1.2-3.9-1.2-.3-2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 004.84 1.24h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2zm0 18.2h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.1.81.83-3.02-.2-.31a8.24 8.24 0 01-1.26-4.4c0-4.56 3.71-8.27 8.27-8.27 2.21 0 4.28.86 5.84 2.42a8.2 8.2 0 012.42 5.85c0 4.56-3.71 8.27-8.27 8.27zm4.53-6.2c-.25-.12-1.47-.72-1.7-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.99-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.53.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28z"/>
+      </symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-gmail" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- link de acessibilidade: permite pular o menu ao navegar por teclado -->
+  <a href="#home" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- cabeçalho -->
+  <header class="header" id="header">
+    <a href="#home" class="logo">Eduardo Levi Souza da Silva<span>.</span></a>
+
+    <button type="button" class="menu-icon" id="menu-icon" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+      <svg class="icon-svg" aria-hidden="true"><use href="#icon-menu"></use></svg>
+    </button>
+
+    <nav id="nav-menu" aria-label="Menu principal">
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Início</a></li>
+        <li><a href="#interesses" class="nav-link">Interesses</a></li>
+        <li><a href="#curriculo" class="nav-link">Currículo</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HOME ================= -->
+    <section class="home" id="home">
+      <div class="home-detail">
+        <h1>Eduardo Levi</h1>
+
+        <!-- texto animado é decorativo (o nome e o parágrafo abaixo já dizem o essencial) -->
+        <h2 class="typed-text" aria-hidden="true">
+          <span id="typed-span"></span><span class="typed-cursor"></span>
+        </h2>
+
+        <p>Sou estudante de Odontologia na Universidade Feevale, atualmente cursando o 2º semestre. Busco uma oportunidade de estágio para acompanhar a rotina clínica, desenvolver postura profissional e ampliar minha vivência prática desde o início da graduação.</p>
+
+        <div class="btn-sci">
+          <a href="Curriculo-Eduardo-Levi.pdf" class="btn" download="Curriculo-Eduardo-Levi.pdf">
+            Baixar Currículo <svg class="icon-svg" aria-hidden="true"><use href="#icon-download"></use></svg>
+          </a>
+
+          <div class="sci">
+            <a href="https://wa.me/5551992539232" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp"><svg class="icon-svg" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></a>
+            <a href="https://www.instagram.com/eduardollevi/?hl=pt-br" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon-svg" aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=eduardolevisilvads7@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Enviar e-mail pelo Gmail"><svg class="icon-svg" aria-hidden="true"><use href="#icon-gmail"></use></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <div class="img-box">
+          <div class="img-item">
+            <img src="imagens/Home1.png" alt="Foto de Eduardo Levi" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERESSES ================= -->
+    <section class="services" id="interesses">
+      <h2 class="heading">Áreas de <span>interesse no estágio</span></h2>
+
+      <div class="services-container">
+        <div class="services-box">
+          <div class="icon"><svg class="icon-svg" aria-hidden="true"><use href="#icon-clipboard"></use></svg></div>
+          <h3>Rotina clínica</h3>
+          <p>Interesse em acompanhar a rotina da clínica, organização do ambiente, fluxo de pacientes e funcionamento do atendimento odontológico.</p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon"><svg class="icon-svg" aria-hidden="true"><use href="#icon-medbadge"></use></svg></div>
+          <h3>Acompanhamento de atendimentos</h3>
+          <p>Interesse em acompanhar atendimentos e procedimentos odontológicos, buscando aprender sobre postura profissional, biossegurança e atendimento ao paciente.</p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon"><svg class="icon-svg" aria-hidden="true"><use href="#icon-list-check"></use></svg></div>
+          <h3>Organização e apoio</h3>
+          <p>Apoio na organização da clínica, dos materiais e da rotina diária, sempre buscando aprender com a prática e com a equipe profissional.</p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon"><svg class="icon-svg" aria-hidden="true"><use href="#icon-cap"></use></svg></div>
+          <h3>Aprendizado contínuo</h3>
+          <p>Interesse em aprender na prática, absorvendo experiências e orientações profissionais para desenvolvimento acadêmico e clínico.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CURRÍCULO ================= -->
+    <section class="resume" id="curriculo">
+      <h2 class="heading">Meu <span>Currículo</span></h2>
+
+      <div class="resume-container">
+        <div class="resume-box resume-tabs" role="tablist" aria-label="Categorias do currículo">
+          <button type="button" class="resume-btn active" role="tab" id="tab-formacao" aria-selected="true" aria-controls="painel-formacao">Formação Complementar</button>
+          <button type="button" class="resume-btn" role="tab" id="tab-ferramentas" aria-selected="false" aria-controls="painel-ferramentas">Ferramentas Digitais</button>
+          <button type="button" class="resume-btn" role="tab" id="tab-perfil" aria-selected="false" aria-controls="painel-perfil">Perfil Profissional</button>
+        </div>
+
+        <div class="resume-box resume-panels">
+          <!-- Formação complementar -->
+          <div class="resume-detail experience active" id="painel-formacao" role="tabpanel" aria-labelledby="tab-formacao" tabindex="0">
+            <h3 class="subheading">Formação <span>Complementar</span></h3>
+            <div class="resume-list">
+              <div class="resume-item">
+                <p class="year">2024 - Atual</p>
+                <h4>Ramarim</h4>
+                <p class="company">Aviamentos/Corte.</p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2023</p>
+                <h4>Grand Prix Senai</h4>
+                <p class="company">1º lugar – Ind. Mobiliária</p>
+                <p class="company">3º lugar – Governamental</p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2025 - Atual</p>
+                <h4>Projetos 3D</h4>
+                <p class="company">Rhinoceros 6.</p>
+                <p class="company">Blender - Em breve.</p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2023</p>
+                <h4>Confeccionador de Calçados</h4>
+                <p class="company">SENAI - Ramarim.</p>
+                <p>800 horas</p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2023</p>
+                <h4>Adobe Photoshop</h4>
+                <p class="company">EASYCOMP.</p>
+                <p>16 horas - Essencial</p>
+                <p>16 horas - Avançado</p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2023</p>
+                <h4>Adobe Illustrator</h4>
+                <p class="company">EASYCOMP.</p>
+                <p>16 horas</p>
+              </div>
+              <div class="resume-item">
+                <p class="year">2023</p>
+                <h4>CorelDRAW - Graphics Suite</h4>
+                <p class="company">EASYCOMP.</p>
+                <p>12 horas - Módulo I</p>
+                <p>16 horas - Módulo II</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ferramentas digitais -->
+          <div class="resume-detail skills" id="painel-ferramentas" role="tabpanel" aria-labelledby="tab-ferramentas" tabindex="0">
+            <h3 class="subheading">Ferramentas <span>Digitais</span></h3>
+            <div class="resume-list skills-list">
+              <div class="resume-item">
+                <img src="imagens/Rhinoceros_6.png" alt="" loading="lazy" decoding="async">
+                <span>Rhinoceros 6</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/Word.png" alt="" loading="lazy" decoding="async">
+                <span>Word</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/Excel.png" alt="" loading="lazy" decoding="async">
+                <span>Excel</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/Powerpoint.png" alt="" loading="lazy" decoding="async">
+                <span>PowerPoint</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/Photoshop.png" alt="" loading="lazy" decoding="async">
+                <span>Photoshop</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/Ilustraitor.png" alt="" loading="lazy" decoding="async">
+                <span>Illustrator</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/Coredraw.png" alt="" loading="lazy" decoding="async">
+                <span>CorelDRAW</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/Canva.png" alt="" loading="lazy" decoding="async">
+                <span>Canva</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/CSS3.png" alt="" loading="lazy" decoding="async">
+                <span>CSS3</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/HTML5.png" alt="" loading="lazy" decoding="async">
+                <span>HTML5</span>
+              </div>
+              <div class="resume-item">
+                <img src="imagens/JavaScript.png" alt="" loading="lazy" decoding="async">
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Perfil profissional -->
+          <div class="resume-detail about" id="painel-perfil" role="tabpanel" aria-labelledby="tab-perfil" tabindex="0">
+            <h3 class="subheading">Perfil <span>Profissional</span></h3>
+            <dl class="resume-list profile-list">
+              <div class="resume-item">
+                <dt>Nome</dt>
+                <dd>Eduardo Levi Souza da Silva</dd>
+              </div>
+              <div class="resume-item">
+                <dt>Cidade</dt>
+                <dd>Nova Hartz - RS</dd>
+              </div>
+              <div class="resume-item">
+                <dt>Formação</dt>
+                <dd>Odontologia - Feevale</dd>
+              </div>
+              <div class="resume-item">
+                <dt>Semestre</dt>
+                <dd>Cursando o 2º semestre</dd>
+              </div>
+              <div class="resume-item">
+                <dt>Disponibilidade</dt>
+                <dd>A combinar</dd>
+              </div>
+              <div class="resume-item">
+                <dt>Telefone</dt>
+                <dd>(51) 99253-9232</dd>
+              </div>
+              <div class="resume-item">
+                <dt>E-mail</dt>
+                <dd>eduardolevisilvads7@gmail.com</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFÓLIO ================= -->
+    <section class="portfolio" id="portfolio">
+      <h2 class="heading">Projetos <span>Acadêmicos</span></h2>
+
+      <div class="portfolio-container">
+        <div class="portfolio-box portfolio-info">
+          <div class="portfolio-detail active" data-index="0">
+            <p class="numb">01</p>
+            <h3>Educação em Saúde Bucal</h3>
+            <p>Projeto educativo realizado na Escola Duque com crianças em torno de 6 anos de idade, voltado à conscientização sobre higiene bucal, escovação correta e alimentação saudável. A atividade contou com apresentação interativa no Canva, demonstração prática com manequim dentário, escova e fio dental, além da entrega de chaveiros em formato de dente modelados em Rhinoceros 3D e impressos pela Group Matrizes.</p>
+            <div class="tech"><p>Canva - Rhinoceros 3D - Impressão 3D</p></div>
+          </div>
+          <div class="portfolio-detail" data-index="1">
+            <p class="numb">02</p>
+            <h3>Chaveiro de Dente 3D</h3>
+            <p>Desenvolvimento de chaveiros odontológicos em formato de dente para atividade educativa infantil sobre saúde bucal. O projeto envolveu modelagem 3D no Rhinoceros 3D e produção física através de impressão 3D realizada pela Group Matrizes, sendo utilizados como brindes educativos durante a apresentação escolar.</p>
+            <div class="tech"><p>Rhinoceros 3D - Impressão 3D - Modelagem - Design</p></div>
+          </div>
+          <div class="portfolio-detail" data-index="2">
+            <p class="numb">03</p>
+            <h3>Ilustrações Anatômicas</h3>
+            <p>Desenvolvimento de estudos visuais e ilustrações anatômicas de elementos dentários utilizados para aprendizado acadêmico e reforço visual na área odontológica, com foco em observação estrutural, anatomia dental e organização didática do conteúdo.</p>
+            <div class="tech"><p>Anatomia dental - Estudos acadêmicos</p></div>
+          </div>
+          <div class="portfolio-detail" data-index="3">
+            <p class="numb">04</p>
+            <h3>Palestra Curaprox</h3>
+            <p>Participação em palestra acadêmica promovida pela Curaprox, voltada à saúde bucal, prevenção e atualização profissional na odontologia. O evento proporcionou contato com profissionais da área, troca de experiências e aprofundamento em cuidados preventivos e educação em saúde.</p>
+            <div class="tech"><p>Palestra acadêmica - Curaprox - Saúde bucal</p></div>
+          </div>
+        </div>
+
+        <div class="portfolio-box portfolio-gallery">
+          <div class="portfolio-carousel" aria-live="polite">
+            <div class="img-slide">
+              <div class="img-item">
+                <img src="imagens/Projeto_Duque.jpeg" alt="Apresentação do projeto de educação em saúde bucal na Escola Duque" loading="lazy" decoding="async">
+              </div>
+              <div class="img-item">
+                <img src="imagens/Chaveiro_Dente.png" alt="Chaveiro em formato de dente modelado em 3D" loading="lazy" decoding="async">
+              </div>
+              <div class="img-item">
+                <img src="imagens/Desenho_Dente.png" alt="Ilustração anatômica de elemento dentário" loading="lazy" decoding="async">
+              </div>
+              <div class="img-item">
+                <img src="imagens/Palestra_CURAPROX.jpeg" alt="Participação na palestra acadêmica da Curaprox" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+
+          <div class="navigation">
+            <button type="button" class="arrow-left" disabled aria-label="Projeto anterior"><svg class="icon-svg" aria-hidden="true"><use href="#icon-chevron-left"></use></svg></button>
+            <button type="button" class="arrow-right" aria-label="Próximo projeto"><svg class="icon-svg" aria-hidden="true"><use href="#icon-chevron-right"></use></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="contact" id="contato">
+      <h2 class="heading">Entre em <span>Contato</span></h2>
+
+      <div class="contact-container">
+        <div class="contact-box">
+          <h3 class="subheading">Disponível para estágio</h3>
+          <p class="desc">Estou disponível para oportunidades de estágio em Odontologia, com interesse em aprender na prática, auxiliar na rotina da clínica e contribuir com responsabilidade.</p>
+
+          <div class="contact-detail">
+            <svg class="icon-svg" aria-hidden="true"><use href="#icon-phone"></use></svg>
+            <div class="detail">
+              <p>Telefone</p>
+              <p>(51) 99253-9232</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <svg class="icon-svg" aria-hidden="true"><use href="#icon-envelope"></use></svg>
+            <div class="detail">
+              <p>Email</p>
+              <p>eduardolevisilvads7@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <svg class="icon-svg" aria-hidden="true"><use href="#icon-map"></use></svg>
+            <div class="detail">
+              <p>Cidade</p>
+              <p>Nova Hartz</p>
+            </div>
+          </div>
+
+          <p class="desc">Respondo preferencialmente via e-mail ou WhatsApp.</p>
+        </div>
+
+        <div class="contact-box">
+          <form id="contactForm" action="https://formsubmit.co/ajax/eduardolevisilvads7@gmail.com" method="POST" novalidate>
+            <h3 class="subheading">Enviar <span>Mensagem</span></h3>
+
+            <!-- configs do FormSubmit -->
+            <input type="hidden" name="_subject" value="Novo contato pelo seu site!">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="field-box">
+              <div class="input-group">
+                <label for="nome" class="sr-only">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Nome completo" autocomplete="name" required>
+              </div>
+              <div class="input-group">
+                <label for="email" class="sr-only">Endereço de e-mail</label>
+                <input type="email" id="email" name="email" placeholder="Endereço de e-mail" autocomplete="email" required>
+              </div>
+              <div class="input-group">
+                <label for="telefone" class="sr-only">Número de telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="Número de telefone" autocomplete="tel" required>
+              </div>
+              <div class="input-group">
+                <label for="assunto" class="sr-only">Assunto</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Assunto" required>
+              </div>
+              <div class="input-group input-group-full">
+                <label for="mensagem" class="sr-only">Sua mensagem</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem" required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn">Enviar Mensagem</button>
+
+            <!-- mensagem de status (anunciada para leitores de tela) -->
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#home" class="logo">Eduardo Levi Souza da Silva<span>.</span></a>
+
+      <ul class="footer-nav">
+        <li><a href="#home">Início</a></li>
+        <li><a href="#interesses">Interesses</a></li>
+        <li><a href="#curriculo">Currículo</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <div class="footer-social">
+        <a href="https://wa.me/5551992539232" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp"><svg class="icon-svg" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></a>
+        <a href="https://www.instagram.com/eduardollevi/?hl=pt-br" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon-svg" aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=eduardolevisilvads7@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Enviar e-mail pelo Gmail"><svg class="icon-svg" aria-hidden="true"><use href="#icon-gmail"></use></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Eduardo Levi. Todos os direitos reservados.</p>
+      <a href="#home" class="back-to-top" aria-label="Voltar ao topo"><svg class="icon-svg" aria-hidden="true"><use href="#icon-chevron-up"></use></svg></a>
+    </div>
+  </footer>
+
+  <!-- custom js -->
+  <script src="index.js"></script>
+</body>
+</html>
